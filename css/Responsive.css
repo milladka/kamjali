@@ -1,0 +1,727 @@
+
+/* ----------- Non-Retina Screens  laptops----------- */
+@media screen
+and (min-device-width: 1200px)
+and (max-device-width: 1600px)
+and (-webkit-min-device-pixel-ratio: 1) {
+
+    html{
+        font-size: 17px;
+    }
+    .title-animate{
+        top: 25px;
+        font-size: 11px;
+    }
+    .text-creation {
+        font-size: 0.9rem;
+        line-height: 1.55rem;
+    }
+    .test{
+        top:0;
+    }
+    .pp-picture{
+        font-size: 0.7rem;
+        line-height: 1.2rem;
+    }
+    .p-picture {
+        position: absolute;
+        width: 80%;
+        text-align: justify;
+        top: 10rem;
+        left: 10%;
+        font-size: 0.7rem;
+        line-height: 1.8rem;
+    }
+    .title-list {
+        color: #fff;
+        z-index: 1;
+        font-size: 0.8rem;
+        letter-spacing: 7px;
+        text-align: center;
+        margin-top: 6rem;
+    }
+    .title-list2 {
+        color: #fff;
+        z-index: 1;
+        font-size: 0.8rem;
+        letter-spacing: 7px;
+        display: block;
+        text-align: center;
+    }
+    .list-project ul {
+        padding: 8% 11%;
+        text-align: center;
+    }
+    /*.logo-home-left {*/
+        /*position: absolute;*/
+        /*left: 6rem;*/
+        /*top: 4.4rem;*/
+        /*width: 3rem;*/
+    /*}*/
+    .logotype {
+        font-size: 0.8rem;
+        color: #fff;
+        padding: 0 1.7rem;
+        position: absolute;
+        top: 19%;
+        left: 8.1%;
+    }
+    .under-logotype {
+        font-size: 0.6rem;
+        color: #fff;
+        padding: 0 4.25rem;
+        position: absolute;
+        top: 22%;
+        left: 0.5rem;
+        letter-spacing: 6px;
+    }
+    .contact100-form {
+        padding: 1rem;
+    }
+    input.input100 {
+        height: 30px;
+    }
+    .label-input100 {
+        font-size: 12px;
+        color: #555555;
+        line-height: 1;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -moz-box;
+        display: -ms-flexbox;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        min-height: 30px;
+        border: 1px solid #e6e6e6;
+        border-bottom: none;
+        padding: 7px 25px;
+        margin-top: 8px;
+        margin-bottom: 0;
+    }
+    .contact100-form-btn {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -moz-box;
+        display: -ms-flexbox;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0 20px;
+        min-width: 200px;
+        height: 40px;
+        border-radius: 2px;
+        background: #000;
+        font-size: 13px;
+        color: #fff;
+        line-height: 1.2;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        -webkit-transition: all 0.4s;
+        -o-transition: all 0.4s;
+        -moz-transition: all 0.4s;
+        transition: all 0.4s;
+        margin-bottom: 17px;
+    }
+    .input100 {
+        display: block;
+        width: 100%;
+        background: transparent;
+        font-size: 13px;
+        color: #666666;
+        line-height: 1.2;
+        padding: 0 25px;
+    }
+    .contact100-form-title {
+        width: 100%;
+        display: block;
+        font-size: 1.1rem;
+        color: #333333;
+        line-height: 0.2;
+        text-align: center;
+        padding-top: 4rem;
+        padding-bottom: 0;
+    }
+    .container-contact100-form-btn {
+        width: 100%;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -moz-box;
+        display: -ms-flexbox;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding-top: 7px;
+    }
+    .contact-left {
+        color: #fff;
+        display: block;
+        margin: 0 auto;
+        width: 50%;
+        padding: 12rem 0 20px 0;
+        text-align: left;
+    }
+    .last-posts {
+        display: block;
+        margin: 0 auto;
+        width: 60%;
+        font-size: 1.5rem;
+        padding-top: 20%;
+        font-weight: bold;
+        cursor: context-menu;
+    }
+    #footer {
+        height: 34px;
+        width: 100%;
+        padding: 10px 0;
+        position: fixed;
+        bottom: -50px;
+        background: #000;
+        font-size: 80%;
+        font-weight: bold;
+        left: 0;
+    }
+    #footerLeft {
+        margin-top: 0;
+    }
+    #footerRight {
+        margin-top: 0;
+    }
+    .form-web {
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        width: 80%;
+        margin: 0 auto;
+    }
+    textarea.input100{
+        min-height: 79px;
+    }
+
+
+}
+
+/* ----------- Retina Screens laptopa----------- */
+@media screen
+and (min-device-width: 1200px)
+and (max-device-width: 1600px)
+and (-webkit-min-device-pixel-ratio: 2)
+and (min-resolution: 192dpi) {
+
+    html{
+        font-size: 15px;
+    }
+    .title-animate{
+        top: 22px;
+        font-size: 10px;
+        left: 200px;
+    }
+    .logotype {
+        top: 13.5%;
+        left: 8.2%;
+    }
+    .under-logotype {
+        top: 15.5%;
+        left: 2.1%;
+    }
+    /*.logo-home-left {*/
+        /*position: absolute;*/
+        /*left: 6.8rem;*/
+        /*top: 4.4rem;*/
+        /*width: 2.5rem;*/
+    /*}*/
+    #rightContent {
+        right: 0;
+    }
+    .overlabvideo p {
+        text-align: justify;
+        display: block;
+        padding: 93px 35px 80px 35px;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+    }
+    #short-menu span {
+        margin-left: 0;
+    }
+    .title-logo-top {
+        left: 48px;
+        top: 17px;
+    }
+    .list-project li a{
+        font-size: 13px;
+    }
+    .title-list{
+        font-size: 14px;
+    }
+    .title-list2{
+        font-size: 14px;
+    }
+    .page2{
+        background-position: right bottom!important;
+    }
+    .p-picture {
+        text-align: justify;
+        font-size: 13px;
+        line-height: 30px;
+        margin: 0 auto;
+        padding: 157px 46px 10px 38px;
+         top: 0;
+        left: 0;
+        width: 100%;
+    }
+    .pp-picture {
+        text-align: justify;
+        font-size: 11px;
+        line-height: 25px;
+        display: block;
+        padding: 120px 34px 4px 30px;
+        width: 100%;
+        top: 0;
+        left: 0;
+    }
+    #r_picture2 {
+        background-position: left bottom;
+    }
+    .list-pub {
+        position: absolute;
+        top: 19em;
+        left: 6em;
+    }
+    .name-public{
+        font-size: 15px;
+        top: 18rem;
+    }
+    .name-public2 {
+        margin-top: 100px !important;
+    }
+    .name-public3 {
+        top: 26rem;
+    }
+    .c-carousel_nav_link {
+        letter-spacing: 2px;
+        font-size: 15px;
+    }
+    .text-creation {
+        font-size: 8px;
+        line-height: 18px;
+    }
+    #r_campaign{
+        background-position: left bottom;
+    }
+    .last-posts {
+        display: block;
+        margin: 0 auto;
+        width: 60%;
+        font-size: 15px;
+        padding-top: 35%;
+        font-weight: bold;
+        cursor: context-menu;
+    }
+    .post-blog div {
+        font-weight: bold;
+        font-size: 13px;
+    }
+    .post-blog p {
+        text-align: left;
+        padding-left: 8px;
+        font-size: 12px;
+    }
+    .last-posts-right {
+        margin-top: 40%;
+    }
+    .last-posts-right img {
+        width: 40%;
+    }
+    .contact100-form-title{
+        font-size: 15px;
+    }
+    .input100{
+        font-size: 13px;
+    }
+    .contact100-form {
+        /*padding: 158px 22px 42px 19px;*/
+    }
+    .label-input100 {
+        min-height: 38px;
+    }
+}
+
+@media only screen and (min-width: 2500px) {
+
+    .text-creation {
+        font-size: 24px;
+        line-height: 47px;
+    }
+    .logotype {
+        font-size: 0.8rem;
+        color: #fff;
+        padding: 0 1.7rem;
+        position: absolute;
+        top: 13%;
+        left: 6%;
+    }
+    /*.logo-home-left {*/
+        /*position: absolute;*/
+        /*left: 6rem;*/
+        /*top: 4.4rem;*/
+        /*width: 4rem;*/
+    /*}*/
+    .under-logotype {
+        font-size: 0.6rem;
+        color: #fff;
+        padding: 0 4.25rem;
+        position: absolute;
+        top: 15%;
+        left: 2.255%;
+        letter-spacing: 5.5px;
+    }
+}
+
+@media only screen
+and (min-device-width: 375px)
+and (max-device-width: 667px)
+and (-webkit-min-device-pixel-ratio: 2) {
+    html{
+        font-size: 13px;
+    }
+    .matnvideoleft {
+        position: absolute;
+        right: 0;
+        top: 25%;
+        z-index: 2;
+        color: #fff;
+        font-size: 18px;
+        letter-spacing: 39px;
+    }
+    .matnvideoright {
+        position: absolute;
+        left: 0;
+        top: 25%;
+        z-index: 2;
+        color: #fff;
+        font-size:18px;
+        letter-spacing: 39px;
+    }
+    .overlabvideo {
+        position: absolute;
+        width: 100%;
+        background: #fff;
+        z-index: 2;
+        height: 162px;
+        bottom: 0;
+    }
+    .overlabvideo p {
+        text-align: justify;
+        padding: 35px 21px 0;
+        width: 100%;
+        left: 0;
+        top: 0;
+    }
+    #short-menu {
+        bottom: 0!important;
+        top: inherit!important;
+        position: fixed;
+        z-index: 1010;
+        height: 2rem;
+        text-align: right;
+        width: 100%;
+        line-height: 1rem;
+        background-color: rgba(0, 0, 0, 0.82);
+    }
+    .item-menu-hide{
+        display: none!important;
+    }
+    .logo-home-left {
+        position: absolute;
+        left: calc(9% + 0px);
+        top: calc(10% - 15px);
+        width: calc(100% /8);
+    }
+    .logotype {
+        font-size: 0.8rem;
+        color: #fff;
+        padding: 0 1.7rem;
+        position: absolute;
+        top: 25%;
+        left: 10.1%;
+    }
+    .form-web{
+        display: none!important;
+    }
+    .under-logotype {
+        font-size: 0.6rem;
+        color: #fff;
+        padding: 0 4.25rem;
+        position: absolute;
+        top: 28%;
+        left: 1.955%;
+        letter-spacing: 5.5px;
+    }
+    #short-menu span{
+        margin-left: 2%!important;
+    }
+    .title-logo-top {
+        position: absolute;
+        left: 9px;
+        top: 18px;
+        color: #656464!important;
+    }
+    .tez-jadide-mohandes{
+        height: 4rem;
+        width: 100%;
+        background: #030303;
+    }
+    .logo-home-right {
+        width: 9rem;
+        top: -25rem;
+        position: absolute;
+    }
+    .title-animate {
+        display: none!important;
+    }
+    #footer{
+        display: none!important;
+    }
+    .form-mobile{
+        display: block!important;
+    }
+    .title-list {
+        color: #fff;
+        z-index: 1;
+        font-size: 0.6rem;
+        letter-spacing: 7px;
+        text-align: center;
+        margin-top: 5rem;
+    }
+    .list-project li a{
+        font-size: 0.9rem;
+    }
+    .list-project li {
+        line-height: 2rem;
+    }
+    .list-project {
+        width: 11.5rem;
+    }
+    .show-item-in-large{
+        display: none!important;
+    }
+    .show-item-in-small{
+        display: block!important;
+    }
+    .ver-mob-list{
+        display: block!important;
+    }
+    .fade-in {
+        opacity: 1;
+    }
+    .title-list2 {
+        color: #fff;
+        z-index: 1;
+        font-size: 0.6rem;
+        letter-spacing: 7px;
+        display: block;
+        text-align: center;
+    }
+    .p-picture {
+        position: absolute;
+        width: 88%;
+        text-align: justify;
+        top: 20%;
+        left: 10%;
+        font-size: 9px;
+        line-height: 15px;
+    }
+    .pp-picture {
+        position: absolute;
+        width: 86%;
+        text-align: justify;
+        top: 0;
+        left: 10%;
+        font-size: 10px;
+        line-height: 14px;
+        padding: 0;
+    }
+    .name-public {
+        color: #8c8c8c;
+        top: 12rem;
+        position: absolute;
+        width: 100%;
+        font-size: 15px;
+        left: 10%;
+    }
+    .list-pub {
+        position: absolute;
+        top: 13em;
+        left: 5em;
+    }
+    .c-carousel_nav_link {
+        position: relative;
+        display: inline-block;
+        color: #616161;
+        letter-spacing: 5px;
+        font-weight: 500;
+        cursor: pointer;
+        font-size: 12px;
+    }
+    .name-public2 {
+        margin-top: 109px!important;
+        color: #1b1b1b55!important;
+    }
+    .ver-large{
+        display: none!important;
+    }
+    .ver-mob{
+        display: inline-block!important;
+    }
+    .test {
+         top:0;
+    }
+    .list{
+        height: 50%!important;
+        overflow-y:scroll!important;
+    }
+    .text-creation {
+        color: #6b6b6b;
+        font-size: 7px;
+        line-height: 14px;
+        text-align: justify;
+        padding: 35px;
+        margin-top: 43px;
+    }
+    .post-blog section {
+        padding: 5px;
+    }
+    .last-posts {
+        display: block;
+        margin: 0 auto;
+        width: 60%;
+        font-size: 16px;
+        padding-top: 8%;
+        font-weight: bold;
+        cursor: context-menu;
+    }
+    .post-blog div {
+        font-weight: bold;
+        font-size: 11px;
+    }
+    .post-blog p {
+        text-align: left;
+        padding-left: 9px;
+        font-size: 12px;
+    }
+    .last-posts-right {
+        display: block;
+        margin: 0 auto;
+        width: 100%;
+        height: 100%;
+        margin-top: 26%;
+    }
+    .contact-left {
+        color: #fff;
+        display: block;
+        margin: 0 auto;
+        width: 76%;
+        padding: 60px 0;
+        text-align: left;
+    }
+    .contact100-form {
+        width: 100%;
+        padding: 46px 30px 63px 30px;
+    }
+    .contact100-form-title {
+        width: 100%;
+        display: block;
+        font-size: 15px;
+        color: #333333;
+        line-height: 1.2;
+        text-align: center;
+        margin-top: 29px;
+        padding-bottom: 10px;
+    }
+    .label-input100 {
+        font-size: 10px;
+        color: #555555;
+        line-height: 1.5;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -moz-box;
+        display: -ms-flexbox;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        min-height: 30px;
+        border: 1px solid #e6e6e6;
+        border-bottom: none;
+        padding: 10px 25px;
+        margin-top: 2px;
+        margin-bottom: 0;
+    }
+    .input100 {
+        display: block;
+        width: 100%;
+        background: transparent;
+        font-family: Poppins-Regular;
+        font-size: 10px;
+        color: #666666;
+        line-height: 1.2;
+        padding: 0 25px;
+    }
+    textarea.input100 {
+        min-height: 86px;
+        padding-top: 19px;
+        padding-bottom: 8px;
+    }
+    .contact100-form-btn {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -moz-box;
+        display: -ms-flexbox;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0 20px;
+        min-width: 100px;
+        height: 34px;
+        border-radius: 2px;
+        background: #000;
+        font-family: Montserrat-Bold;
+        font-size: 12px;
+        color: #fff;
+        line-height: 1.2;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        -webkit-transition: all 0.4s;
+        -o-transition: all 0.4s;
+        -moz-transition: all 0.4s;
+        transition: all 0.4s;
+    }
+    input.input100 {
+        height: 34px;
+    }
+    .container-contact100-form-btn {
+        width: 100%;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -moz-box;
+        display: -ms-flexbox;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding-top: 6px;
+        padding-bottom: 20px;
+    }
+    .name-public3 {
+        top: 21rem;
+    }
+
+
+
+}
+
+
